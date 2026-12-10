@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+gpu_player
+gpu_player.exe
+game_log.txt
